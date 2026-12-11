@@ -1,6 +1,6 @@
 # 👋 Hi, I'm Fathimathul Hennath P.H.
 
-**Ocean modeller who seeks to work on the improvement of ocean forecasting using machine learning and numerical modelling**
+**Ocean modeller who seeks to work on the improvement of ocean forecasting using machine learning**
 
 I am a Master's graduate in Oceanography specialising in **numerical ocean modelling (ROMS, MOM6)**, **climate data analysis**, and **hybrid machine learning architectures (BCNN, LSTM-VMD)** for ocean-atmosphere forecasting.
 
